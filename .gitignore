@@ -1,0 +1,7 @@
+__pycache__
+*.fdb
+*.aux
+*.fls
+*.log
+*.gz
+*.fdb_latexmk
